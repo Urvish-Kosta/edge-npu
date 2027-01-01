@@ -24,7 +24,7 @@ test: jobs
 mutants:        # break the RTL on purpose; every break must be caught
 	python3 scripts/mutants.py
 
-layout:         # RTL to GDS, about half an hour; see layout/README.md
+layout:         # RTL to GDS, about two hours; see layout/README.md
 	bash layout/run.sh
 
 check:          # design rules, layout versus schematic, gate-level simulation
