@@ -1,0 +1,4 @@
+klayout==0.30.14
+numpy
+scikit-learn
+yowasp-yosys==0.72.0.0.post1310
