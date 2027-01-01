@@ -25,10 +25,10 @@ mutants:        # break the RTL on purpose; every break must be caught
 	python3 scripts/mutants.py
 
 layout:         # RTL to GDS, about half an hour; see layout/README.md
-	layout/run.sh
+	bash layout/run.sh
 
 check:          # design rules, layout versus schematic, gate-level simulation
-	layout/check.sh
+	bash layout/check.sh
 
 report:         # docs/results from the logs of the steps above
 	python3 scripts/report.py
